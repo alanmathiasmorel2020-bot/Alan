@@ -1,166 +1,172 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width,initial-scale=1" />
-	<title>Taller Multiservicio - Reserva</title>
-	<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚙️ TurboFix - Tu Taller de Confianza</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-	<div class="qr-header">
-		<div class="qr-header-content">
-			<img id="qr-code-header" src="" alt="QR Code" class="qr-header-image">
-			<span class="qr-label">Códi Acceso</span>
-		</div>
-	</div>
-	<header class="hero">
-		<h1>Taller Multiservicio</h1>
-		<p>Reparación y mantenimiento para todo tipo de vehículos — autos, motos, camiones y más.</p>
-	</header>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">⚙️</span>
+                <h1>TurboFix</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#sobre">Sobre Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
 
-	<main class="container">
-		<div>
-			<section id="offers" class="card">
-				<h2>Ofertas Especiales</h2>
-				<div id="offers-list" class="offers-grid"></div>
-			</section>
-		<section id="gallery" class="card">
-			<h2>Galería del taller</h2>
-			<div class="gallery-grid">
-				<figure class="gallery-item">
-					<div class="gallery-image gallery-img-1" aria-label="Servicio profesional en acción"></div>
-					<figcaption>Servicio profesional en acción</figcaption>
-				</figure>
-				<figure class="gallery-item">
-					<div class="gallery-image gallery-img-2" aria-label="Taller equipado y moderno"></div>
-					<figcaption>Taller equipado y moderno</figcaption>
-				</figure>
-				<figure class="gallery-item">
-					<div class="gallery-image gallery-img-3" aria-label="Herramientas listas para reparar"></div>
-					<figcaption>Herramientas listas para reparar</figcaption>
-				</figure>
-				<figure class="gallery-item">
-					<div class="gallery-image gallery-img-4" aria-label="Atención integral a vehículos"></div>
-					<figcaption>Atención integral a vehículos</figcaption>
-				</figure>
-			</div>
-		</section>
-		<section id="workshop-tour" class="card">
-			<h2>Tu Taller de Confianza</h2>
-			<div class="workshop-content">
-				<div class="workshop-text">
-					<h3>Bienvenido a Nuestro Espacio</h3>
-					<p>Más que un taller, somos una familia dedicada a mantener tu vehículo en perfecto estado. Cada rincón está pensado para ofrecerte el mejor servicio, con equipos de última generación y un equipo humano apasionado por lo que hace.</p>
-					<p>Aquí no eres solo un cliente más — conocerás a nuestros mecánicos, entenderás cómo trabajamos, y verás que cada detalle importa. La transparencia y la calidad no son promesas vacías, son acciones todos los días.</p>
-					<p style="font-size:0.85rem;color:var(--muted);margin-top:20px;font-style:italic;">Descubre cada aspecto del taller →</p>
-				</div>
-				<div class="workshop-gallery">
-					<figure class="workshop-item">
-						<div class="workshop-image-wrapper">
-							<img src="data:image/svg+xml,%3Csvg xmlns%3D%27http%3A//www.w3.org/2000/svg%27 width%3D%27400%27 height%3D%27300%27 viewBox%3D%270 0 400 300%27%3E%3Crect width%3D%27400%27 height%3D%27300%27 fill%3D%27%230b2438%27/%3E%3Crect x%3D%2780%27 y%3D%27110%27 width%3D%22240%27 height%3D%22100%27 rx%3D%2712%27 fill%3D%27%233d6f91%27/%3E%3Ccircle cx%3D%27120%27 cy%3D%27200%27 r%3D%2740%27 fill%3D%27%23c8d5df%27/%3E%3Ccircle cx%3D%27280%27 cy%3D%27200%27 r%3D%2740%27 fill%3D%27%23c8d5df%27/%3E%3Cpath d%3D%27M80 110 L120 70 L280 70 L320 110 Z%27 fill%3D%27%232f4e6c%27/%3E%3Crect x%3D%27140%27 y%3D%27150%27 width%3D%2740%27 height%3D%2760%27 rx%3D%278%27 fill%3D%27%23f4d76c%27/%3E%3Crect x%3D%27220%27 y%3D%27140%27 width%3D%2740%27 height%3D%2770%27 rx%3D%278%27 fill%3D%27%23f4d76c%27/%3E%3Ctext x%3D%27200%27 y%3D%27270%27 font-size%3D%2722%27 fill%3D%27%23ffffff%27 text-anchor%3D%27middle%27 font-family%3D%27Arial%27%3ETécnicos%3C/text%3E%3C/svg%3E" alt="Nuestro Equipo" class="workshop-full-image">
-							<div class="overlay-label">Nuestro Equipo</div>
-						</div>
-						<figcaption>Técnicos Profesionales</figcaption>
-					</figure>
-					<figure class="workshop-item">
-						<div class="workshop-image-wrapper">
-							<img src="data:image/svg+xml,%3Csvg xmlns%3D%27http%3A//www.w3.org/2000/svg%27 width%3D%27400%27 height%3D%27300%27 viewBox%3D%270 0 400 300%27%3E%3Crect width%3D%27400%27 height%3D%27300%27 fill%3D%27%23172e33%27/%3E%3Crect x%3D%2790%27 y%3D%2790%27 width%3D%22220%27 height%3D%22100%27 rx%3D%2710%27 fill%3D%27%233a6971%27/%3E%3Crect x%3D%28110%27 y%3D%2760%27 width%3D%22180%27 height%3D%2280%27 rx%3D%2710%27 fill%3D%27%234d8b98%27/%3E%3Cline x1%3D%27120%27 y1%3D%27155%27 x2%3D%27280%27 y2%3D%27155%27 stroke%3D%27%23a7d8e5%27 stroke-width%3D%2712%27 stroke-linecap%3D%27round%27/%3E%3Crect x%3D%27130%27 y%3D%27170%27 width%3D%2740%27 height%3D%2270%27 rx%3D%278%27 fill%3D%27%23f4d76c%27/%3E%3Crect x%3D%27230%27 y%3D%27170%27 width%3D%2740%27 height%3D%2270%27 rx%3D%278%27 fill%3D%27%23f4d76c%27/%3E%3Ctext x%3D%27200%27 y%3D%27270%27 font-size%3D%2722%27 fill%3D%27%23ffffff%27 text-anchor%3D%27middle%27 font-family%3D%27Arial%27%3ETaller%3C/text%3E%3C/svg%3E" alt="El Taller" class="workshop-full-image">
-							<div class="overlay-label">El Taller</div>
-						</div>
-						<figcaption>Instalaciones Modernas</figcaption>
-					</figure>
-					<figure class="workshop-item">
-						<div class="workshop-image-wrapper">
-							<img src="data:image/svg+xml,%3Csvg xmlns%3D%27http%3A//www.w3.org/2000/svg%27 width%3D%27400%27 height%3D%27300%27 viewBox%3D%270 0 400 300%27%3E%3Crect width%3D%27400%27 height%3D%27300%27 fill%3D%27%23192c2f%27/%3E%3Crect x%3D%2790%27 y%3D%2790%27 width%3D%22120%27 height%3D%22120%27 fill%3D%27%23dbac52%27 rx%3D%2710%27/%3E%3Cline x1%3D%28110%27 y1%3D%28130%27 x2%3D%28170%27 y2%3D%28130%27 stroke%3D%27%230f1f23%27 stroke-width%3D%2710%27/%3E%3Cline x1%3D%28110%27 y1%3D%28170%27 x2%3D%28170%27 y2%3D%28170%27 stroke%3D%27%230f1f23%27 stroke-width%3D%2710%27/%3E%3Cpath d%3D%27M240 120 L320 160 L240 200 Z%27 fill%3D%27%23c9d7e5%27/%3E%3Crect x%3D%27220%27 y%3D%27160%27 width%3D%2780%27 height%3D%2270%27 fill%3D%27%23b2cfd8%27 rx%3D%2710%27/%3E%3Ctext x%3D%27200%27 y%3D%27270%27 font-size%3D%2722%27 fill%3D%27%23ffffff%27 text-anchor%3D%27middle%27 font-family%3D%27Arial%27%3EProfesional%3C/text%3E%3C/svg%3E" alt="Profesionalismo" class="workshop-full-image">
-							<div class="overlay-label">Profesionalismo</div>
-						</div>
-						<figcaption>Certificados y Expertos</figcaption>
-					</figure>
-				</div>
-			</div>
-		</section>
-			<section id="services" class="card">
-				<h2>Servicios</h2>
-				<ul id="services-list"></ul>
-			</section>
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>¡Bienvenido a TurboFix!</h2>
+            <p>Tu taller mecánico con las mejores vibraciones</p>
+            <button class="btn btn-primary">Solicita tu Cita</button>
+        </div>
+    </section>
 
-			<section id="why" class="card">
-				<h2>Por qué elegirnos</h2>
-				<div id="why-list"></div>
-			</section>
+    <!-- Servicios -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="icon">🔧</div>
+                    <h3>Reparaciones Generales</h3>
+                    <p>Arreglamos todo tipo de averías con profesionalismo y rapidez</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">🛢️</div>
+                    <h3>Cambio de Aceite</h3>
+                    <p>Mantenimiento completo para mantener tu motor en perfecto estado</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">🛞</div>
+                    <h3>Neumáticos</h3>
+                    <p>Cambio, alineación y balanceo de ruedas</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">⚡</div>
+                    <h3>Sistema Eléctrico</h3>
+                    <p>Revisión y reparación de sistemas eléctricos y electrónicos</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">🔩</div>
+                    <h3>Frenos</h3>
+                    <p>Revisión completa y cambio de pastillas y discos</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">🧼</div>
+                    <h3>Detallado</h3>
+                    <p>Limpieza y pulido profesional de tu vehículo</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-			<section id="reviews" class="card">
-				<h2>Lo que dicen nuestros clientes</h2>
-				<div id="reviews-list"></div>
-			</section>
+    <!-- Sobre Nosotros -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h2>Sobre Nosotros</h2>
+                    <p>En TurboFix somos un equipo apasionado por los automóviles. Con más de 15 años de experiencia, hemos ganado la confianza de miles de clientes.</p>
+                    <p>Usamos las mejores herramientas y repuestos originales para garantizar la calidad de nuestro trabajo.</p>
+                    <ul class="features-list">
+                        <li>✅ Técnicos certificados</li>
+                        <li>✅ Garantía en todos los trabajos</li>
+                        <li>✅ Atención rápida y profesional</li>
+                        <li>✅ Presupuestos transparentes</li>
+                    </ul>
+                </div>
+                <div class="sobre-image">
+                    <div class="placeholder-image">🏎️</div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-			<section id="tools" class="card">
-				<h2>Equipamiento</h2>
-				<ul id="tools-list"></ul>
-			</section>
+    <!-- Testimonios -->
+    <section class="testimonios">
+        <div class="container">
+            <h2 class="section-title">¿Qué dicen nuestros clientes?</h2>
+            <div class="testimonios-grid">
+                <div class="testimonio-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Excelente servicio, muy profesionales. Mi auto quedó como nuevo!"</p>
+                    <p class="autor">- Carlos M.</p>
+                </div>
+                <div class="testimonio-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Los mejores mecánicos del barrio. ¡Siempre vuelvo aquí!"</p>
+                    <p class="autor">- María L.</p>
+                </div>
+                <div class="testimonio-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Precio justo y trabajo de calidad. ¡Muy recomendado!"</p>
+                    <p class="autor">- Juan P.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-			<section id="staff" class="card">
-				<h2>Nuestro equipo</h2>
-				<ul id="staff-list"></ul>
-			</section>
-		</div>
+    <!-- Contacto -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">Ponte en Contacto</h2>
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>Calle Principal 123, Tu Ciudad</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+34 123 456 789</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">⏰</span>
+                        <div>
+                            <h4>Horarios</h4>
+                            <p>Lun - Viernes: 8:00 - 18:00<br>Sábado: 9:00 - 14:00</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">✉️</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@turbofix.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="formulario">
+                    <input type="text" placeholder="Tu Nombre" required>
+                    <input type="email" placeholder="Tu Email" required>
+                    <textarea placeholder="Tu Mensaje" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
 
-		<section id="booking" class="card">
-			<h2>Reservar cita</h2>
-			<form id="booking-form">
-				<label>Nombre: <input id="name" required></label>
-				<label>Teléfono: <input id="phone" required></label>
-				<label>Tipo de vehículo:
-					<select id="vehicle-type">
-						<option value="Auto">Auto</option>
-						<option value="Moto">Moto</option>
-						<option value="Camión">Camión</option>
-						<option value="Otro">Otro</option>
-					</select>
-				</label>
-				<label>Servicios (marca los que quieras):</label>
-				<div id="services-checkboxes" class="checkbox-grid"></div>
-				<label>Fecha y hora: <input id="datetime" type="datetime-local" required></label>
-				<div class="actions">
-					<button type="submit">Reservar</button>
-					<button type="button" id="clear">Borrar</button>
-				</div>
-			</form>
-			<div id="booking-result" class="result" aria-live="polite"></div>
-			<section id="saved-bookings" class="card">
-				<h2>Reservas guardadas</h2>
-				<div id="bookings-list"></div>
-			</section>
-		</section>
-	</main>
-
-	<footer class="footer">
-		<div class="footer-content">
-			<small>Generado por el sistema del taller — demo local</small>
-		</div>
-	</footer>
-
-	<!-- Payment modal -->
-	<div id="payment-modal" class="modal" aria-hidden="true">
-		<div class="modal-backdrop" id="modal-backdrop"></div>
-		<div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="payment-title">
-			<button id="modal-close" class="modal-close">✕</button>
-			<h3 id="payment-title">Pagar Reserva</h3>
-			<div id="payment-body">
-				<div id="payment-amount" style="font-weight:700;margin-bottom:8px">Total: $0</div>
-				<div id="card-options" class="card-options"></div>
-				<label>Nombre en la tarjeta: <input id="card-name"></label>
-				<label>Número de tarjeta: <input id="card-number" placeholder="0000 0000 0000 0000"></label>
-				<label>Expiración: <input id="card-exp" placeholder="MM/AA"></label>
-				<label>CVV: <input id="card-cvv" placeholder="123"></label>
-				<div style="margin-top:12px;display:flex;gap:8px;justify-content:flex-end">
-					<button id="pay-button">Pagar</button>
-				</div>
-			</div>
-			<div id="payment-status" style="margin-top:12px"></div>
-		</div>
-	</div>
-
-	<script src="script.js"></script>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 TurboFix - Tu Taller de Confianza. Todos los derechos reservados. ⚙️</p>
+        </div>
+    </footer>
 </body>
 </html>
